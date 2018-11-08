@@ -33,9 +33,11 @@ You should see now something like this:
 
 * `bash get_galois.sh`
 
+
     orges@hpLeka:~/github/galois/curls$ bash get_galois.sh
     home,o=root,g=root:ro=1,wo=1,xo=1,rg=1;wg=0,xg=1,rot=1;wot=0,xot=1
     models,o=root,g=producer:ro=1,wo=1,xo=1,rg=1;wg=1,xg=1,rot=1;wot=0,xot=1
+
 
 We see here that we have two subdirectories: home and models, which are owned both by the user root.
 models is owned by the group producers. Furthermore we have some metadata about the directories:
@@ -70,10 +72,12 @@ So we see here that gauss is in the group producer. gauss and conway each have a
 
 * Let us see what is in the home directory of gauss (/galois/home/gauss):
 
+
     orges@hpLeka:~/github/galois/curls$ bash get_gauss.sh
     boston.pfa,o=gauss,g=gauss:ro=1,wo=1,xo=1,rg=1;wg=0,xg=1,rot=1;wot=0,xot=1
     iris.pfa,o=gauss,g=gauss:ro=1,wo=1,xo=1,rg=1;wg=0,xg=1,rot=1;wot=0,xot=1
     test,o=root,g=gauss:ro=1,wo=1,xo=1,rg=1;wg=0,xg=1,rot=0;wot=0,xot=0
+
 
 So we see here, that gauss has two models iris.pfa and boston.pfa which are executable by conway but are only writable by root and gauss. Futhermore gauss has a test directory which is owned by root. Others, such as conway can not read, write or execute the directory.
 
