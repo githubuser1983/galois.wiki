@@ -94,7 +94,7 @@ You should see the json-pfa document. This could be used as a reference for this
 
 * `bash post_data_iris.sh`
 
-     orges@hpLeka:~/github/galois/curls$ bash post_data_iris.sh
+    orges@hpLeka:~/github/galois/curls$ bash post_data_iris.sh
     {"setosa":0.0,"versicolor":0.90740741,"virginica":0.09259259}
 
 
