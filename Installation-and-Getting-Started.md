@@ -17,11 +17,11 @@ Then clone the server:
 
 You should see now something like this:
 
-   orges@hpLeka:~/github/galois$ gunicorn server:api
-   [2018-11-08 03:57:55 +0000] [27903] [INFO] Starting gunicorn 19.9.0
-   [2018-11-08 03:57:55 +0000] [27903] [INFO] Listening at: http://127.0.0.1:8000 (27903)
-   [2018-11-08 03:57:55 +0000] [27903] [INFO] Using worker: sync
-   [2018-11-08 03:57:55 +0000] [27908] [INFO] Booting worker with pid: 27908
+    orges@hpLeka:~/github/galois$ gunicorn server:api
+    [2018-11-08 03:57:55 +0000] [27903] [INFO] Starting gunicorn 19.9.0
+    [2018-11-08 03:57:55 +0000] [27903] [INFO] Listening at: http://127.0.0.1:8000 (27903)
+    [2018-11-08 03:57:55 +0000] [27903] [INFO] Using worker: sync
+    [2018-11-08 03:57:55 +0000] [27908] [INFO] Booting worker with pid: 27908
 
 * Start making queries against the server:
 
