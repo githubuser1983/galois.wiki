@@ -57,7 +57,9 @@ models is owned by the group producers. Furthermore we have some metadata about 
 * `bash get_user.sh`
 
     root
+
     gauss
+
     conway
 
 So we have three users. Let us see in which groups they are:
@@ -65,7 +67,9 @@ So we have three users. Let us see in which groups they are:
 * `bash get_uig.sh`
 
     gauss,producer
+
     gauss,gauss
+
     conway,conway
 
 So we see here that gauss is in the group producer. gauss and conway each have a group which is named after them. This is meaningful, if they want to share their models in the home directory:
